@@ -1,0 +1,13 @@
+Store ID,SKU,Product Name,Category,Price,Quantity,Last Updated
+STORE001,SKU-001,Laptop Pro 15,Electronics,1299.99,5,2024-01-15
+STORE001,SKU-002,Wireless Mouse,Accessories,29.99,50,2024-01-14
+STORE001,SKU-003,Mechanical Keyboard,Accessories,89.99,25,2024-01-14
+STORE002,SKU-001,Laptop Pro 15,Electronics,1299.99,3,2024-01-15
+STORE002,SKU-004,USB-C Cable,Accessories,15.99,100,2024-01-13
+STORE002,SKU-005,Desk Lamp,Furniture,45.50,12,2024-01-12
+STORE003,SKU-002,Wireless Mouse,Accessories,29.99,75,2024-01-15
+STORE003,SKU-006,Monitor Stand,Furniture,39.99,8,2024-01-10
+STORE003,SKU-007,Webcam 1080p,Electronics,79.99,20,2024-01-15
+STORE001,SKU-008,HDMI Cable,Accessories,12.99,200,2024-01-11
+STORE002,SKU-009,Portable SSD,Electronics,199.99,15,2024-01-14
+STORE003,SKU-010,Phone Stand,Accessories,9.99,60,2024-01-15
